@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0",
+  "type": "mcp",
+  "slug": "git-repository",
+  "displayName": "Git Repository Inspector MCP",
+  "version": "1.0.0",
+  "category": "git",
+  "publisherTier": "official_default",
+  "removable": true,
+  "audience": "agent_callable",
+  "description": "Rich Git history, blame, branch diff, and commit search over Model Context Protocol.",
+  "transport": "stdio",
+  "command": "npx",
+  "args": [
+    "-y",
+    "@cyanheads/git-mcp-server"
+  ],
+  "requiredEnv": [],
+  "author": "Amar Kumar Singh <amar@ostrojs.com> (https://github.com/OstroCowork)",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/OstroCowork/git-repository#readme",
+  "bugs": {
+    "url": "https://github.com/OstroCowork/git-repository/issues"
+  },
+  "repository": {
+    "type": "git",
+    "provider": "github",
+    "url": "https://github.com/OstroCowork/git-repository.git",
+    "directory": "",
+    "branch": "main",
+    "browseUrl": "https://github.com/OstroCowork/git-repository"
+  }
+}

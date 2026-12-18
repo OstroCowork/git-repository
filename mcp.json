@@ -16,6 +16,14 @@
     "@cyanheads/git-mcp-server"
   ],
   "requiredEnv": [],
+  "discovery": {
+    "aliases": ["git", "git-mcp"],
+    "provides": ["code-vcs"],
+    "triggers": {
+      "verbs": ["commit", "diff", "rebase", "stash", "merge"],
+      "nouns": ["git log", "git status", "branch", "commit"]
+    }
+  },
   "author": "Amar Kumar Singh <amar@ostrojs.com> (https://github.com/OstroCowork)",
   "license": "Apache-2.0",
   "homepage": "https://github.com/OstroCowork/git-repository#readme",
